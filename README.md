@@ -8,7 +8,7 @@
 
 ## 🌌 Overview
 
-This project involves the development of an autonomous **4-wheel differential drive Mars Rover prototype** designed for traversal in unknown Martian terrain. The rover was equipped with various sensors and technologies to achieve **robust obstacle avoidance** and efficient **goal-to-goal traversal**.
+This project involves the development of an autonomous **6-wheel differential drive Mars Rover prototype** designed for traversal in unknown Martian terrain. The rover was equipped with various sensors and technologies to achieve **robust obstacle avoidance** and efficient **goal-to-goal traversal**.
 
 ---
 
